@@ -49,7 +49,8 @@ device-node access) was not checked.
 
 The [full 4.14 CVE candidate ledger](CVE_LEDGER.tsv) records each in-scope candidate's stock 4.4.83 status
 ("n/a" when the CVE is not a 4.4 candidate), 4.14 classification, fix reference, full affected-file list and
-description.
+description. Where the CVE record lists no files, the list is taken from the upstream fix commit;
+"n/a (no fix commit)" marks the 57 CVEs that have none.
 
 ## Hardware validation
 
