@@ -1,6 +1,6 @@
 CVE	stock 4.4.83	our 4.14	our 4.14 fix	files	description
 CVE-2005-3660	n/a	open			Linux kernel 2.4 and 2.6 allows attackers to cause a denial of service (memory exhaustion and panic) by creating a large number of connected file descriptors or
-CVE-2007-3719	n/a	open			The process scheduler in the Linux kernel 2.6.16 gives preference to "interactive" processes that perform voluntary sleeps, which allows local users to cause a 
+CVE-2007-3719	n/a	open			"The process scheduler in the Linux kernel 2.6.16 gives preference to ""interactive"" processes that perform voluntary sleeps, which allows local users to cause a "
 CVE-2008-4609	n/a	open			The TCP implementation in (1) Linux, (2) platforms based on BSD Unix, (3) Microsoft Windows, (4) Cisco products, and probably other operating systems allows rem
 CVE-2010-0298	n/a	fixed-stable	stable (by base release)		KVM: x86 emulator: fix memory access during x86 emulation
 CVE-2010-4563	n/a	open			The Linux kernel, when using IPv6, allows remote attackers to determine whether a host is sniffing the network by sending an ICMPv6 Echo Request to a multicast 
@@ -82,7 +82,7 @@ CVE-2016-6828	n/a	fixed-stable	stable (by base release)		The tcp_check_send_head
 CVE-2016-7042	n/a	fixed-stable	stable (by base release)		The proc_keys_show function in security/keys/proc.c in the Linux kernel through 4.8.2, when the GNU Compiler Collection (gcc) stack protector is enabled, uses a
 CVE-2016-7097	n/a	fixed-stable	stable (by base release)		The filesystem implementation in the Linux kernel through 4.8.2 preserves the setgid bit during a setxattr call, which allows local users to gain group privileg
 CVE-2016-7117	n/a	fixed-stable	stable (by base release)		Use-after-free vulnerability in the __sys_recvmmsg function in net/socket.c in the Linux kernel before 4.5.2 allows remote attackers to execute arbitrary code v
-CVE-2016-7118	n/a	not-affected			fs/fcntl.c in the "aufs 3.2.x+setfl-debian" patch in the linux-image package 3.2.0-4 (kernel 3.2.81-1) in Debian wheezy mishandles F_SETFL fcntl calls on direct
+CVE-2016-7118	n/a	not-affected			"fs/fcntl.c in the ""aufs 3.2.x+setfl-debian"" patch in the linux-image package 3.2.0-4 (kernel 3.2.81-1) in Debian wheezy mishandles F_SETFL fcntl calls on direct"
 CVE-2016-7425	n/a	fixed-stable	stable (by base release)		The arcmsr_iop_message_xfer function in drivers/scsi/arcmsr/arcmsr_hba.c in the Linux kernel through 4.8.2 does not restrict a certain length field, which allow
 CVE-2016-7910	n/a	fixed-stable	stable (by base release)		Use-after-free vulnerability in the disk_seqf_stop function in block/genhd.c in the Linux kernel before 4.7.1 allows local users to gain privileges by leveragin
 CVE-2016-7911	n/a	fixed-stable	stable (by base release)		Race condition in the get_task_ioprio function in block/ioprio.c in the Linux kernel before 4.6.6 allows local users to gain privileges or cause a denial of ser
@@ -135,14 +135,14 @@ CVE-2016-20022	OPEN	fixed-stable	stable (by base release)		USB: validate wMaxPac
 CVE-2017-0627	n/a	fixed-stable	stable (by base release)		An information disclosure vulnerability in the kernel UVC driver could enable a local malicious application to access data outside of its permission levels.
 CVE-2017-0786	n/a	fixed-stable	stable (by base release)		brcmfmac: add length check in brcmf_cfg80211_escan_handler()
 CVE-2017-0861	OPEN	not-affected			ALSA: pcm: prevent UAF in snd_pcm_info
-CVE-2017-2583	n/a	fixed-stable	stable (by base release)		The load_segment_descriptor implementation in arch/x86/kvm/emulate.c in the Linux kernel before 4.9.5 improperly emulates a "MOV SS, NULL selector" instruction,
+CVE-2017-2583	n/a	fixed-stable	stable (by base release)		"The load_segment_descriptor implementation in arch/x86/kvm/emulate.c in the Linux kernel before 4.9.5 improperly emulates a ""MOV SS, NULL selector"" instruction,"
 CVE-2017-2584	n/a	fixed-stable	stable (by base release)		arch/x86/kvm/emulate.c in the Linux kernel through 4.9.3 allows local users to obtain sensitive information from kernel memory or cause a denial of service (use
 CVE-2017-2596	n/a	fixed-stable	stable (by base release)		The nested_vmx_check_vmptr function in arch/x86/kvm/vmx.c in the Linux kernel through 4.9.8 improperly emulates the VMXON instruction, which allows KVM L1 guest
 CVE-2017-2618	n/a	fixed-stable	stable (by base release)		selinux: fix off-by-one in setprocattr a local process with the process:setfscreate permission can cause a kernel panic
 CVE-2017-2636	n/a	fixed-stable	stable (by base release)		Race condition in drivers/tty/n_hdlc.c in the Linux kernel through 4.10.1 allows local users to gain privileges or cause a denial of service (double free) by se
 CVE-2017-2647	n/a	fixed-stable	stable (by base release)		Null pointer dereference in search_keyring
 CVE-2017-2671	n/a	fixed-stable	stable (by base release)		Linux kernel ping socket / AF_LLC connect() sin_family race
-CVE-2017-5123	n/a	fixed-stable	stable (by base release)		As of commit 4c48abe91be0 ("waitid(): switch copyout of siginfo to unsafe_put_user()") in v4.13, waitid() stopped performing access_ok() checks on the infop arg
+CVE-2017-5123	n/a	fixed-stable	stable (by base release)		"As of commit 4c48abe91be0 (""waitid(): switch copyout of siginfo to unsafe_put_user()"") in v4.13, waitid() stopped performing access_ok() checks on the infop arg"
 CVE-2017-5546	n/a	fixed-stable	stable (by base release)		The freelist-randomization feature in mm/slab.c in the Linux kernel 4.8.x and 4.9.x before 4.9.5 allows local users to cause a denial of service (duplicate free
 CVE-2017-5549	n/a	fixed-stable	stable (by base release)		The klsi_105_get_line_state function in drivers/usb/serial/kl5kusb105.c in the Linux kernel before 4.9.5 places uninitialized heap-memory contents into a log en
 CVE-2017-5550	n/a	fixed-stable	stable (by base release)		Off-by-one error in the pipe_advance function in lib/iov_iter.c in the Linux kernel before 4.9.5 allows local users to obtain sensitive information from uniniti
@@ -165,7 +165,7 @@ CVE-2017-6347	n/a	fixed-stable	stable (by base release)		The ip_cmsg_recv_checks
 CVE-2017-6348	n/a	fixed-stable	stable (by base release)		The hashbin_delete function in net/irda/irqueue.c in the Linux kernel before 4.9.13 improperly manages lock dropping, which allows local users to cause a denial
 CVE-2017-6353	n/a	fixed-stable	stable (by base release)		net/sctp/socket.c in the Linux kernel through 4.10.1 does not properly restrict association peel-off operations during certain wait states, which allows local u
 CVE-2017-6874	n/a	fixed-stable	stable (by base release)		Race condition in kernel/ucount.c in the Linux kernel through 4.10.2 allows local users to cause a denial of service (use-after-free and system crash) or possib
-CVE-2017-6951	n/a	fixed-stable	stable (by base release)		NULL pointer dereference in keyring_search_aux when type is "dead"
+CVE-2017-6951	n/a	fixed-stable	stable (by base release)		"NULL pointer dereference in keyring_search_aux when type is ""dead"""
 CVE-2017-7184	n/a	fixed-stable	stable (by base release)		Missing range checks in xfrm_user allow heap buffer overflow and privilege escalation
 CVE-2017-7187	n/a	fixed-stable	stable (by base release)		The sg_ioctl function in drivers/scsi/sg.c in the Linux kernel through 4.10.4 allows local users to cause a denial of service (stack-based buffer overflow) or p
 CVE-2017-7261	n/a	fixed-stable	stable (by base release)		drm/vmwgfx: check that number of mip levels is above zero
@@ -233,14 +233,14 @@ CVE-2017-11600	OPEN	fixed-stable	stable (by base release)		net/xfrm/xfrm_policy.
 CVE-2017-12134	n/a	fixed-stable	stable (by base release)		The xen_biovec_phys_mergeable function in drivers/xen/biomerge.c in Xen might allow local OS guest users to corrupt block device data streams and consequently o
 CVE-2017-12146	n/a	fixed-stable	stable (by base release)		The driver_override implementation in drivers/base/platform.c in the Linux kernel before 4.12.1 allows local users to gain privileges by leveraging a race condi
 CVE-2017-12153	OPEN	fixed-stable	stable (by base release)		A security flaw was discovered in the nl80211_set_rekey_data() function in net/wireless/nl80211.c in the Linux kernel through 4.13.3. This function does not che
-CVE-2017-12154	n/a	fixed-stable	stable (by base release)		The prepare_vmcs02 function in arch/x86/kvm/vmx.c in the Linux kernel through 4.13.3 does not ensure that the "CR8-load exiting" and "CR8-store exiting" L0 vmcs
+CVE-2017-12154	n/a	fixed-stable	stable (by base release)		"The prepare_vmcs02 function in arch/x86/kvm/vmx.c in the Linux kernel through 4.13.3 does not ensure that the ""CR8-load exiting"" and ""CR8-store exiting"" L0 vmcs"
 CVE-2017-12168	n/a	fixed-stable	stable (by base release)		The access_pmu_evcntr function in arch/arm64/kvm/sys_regs.c in the Linux kernel before 4.8.11 allows privileged KVM guest OS users to cause a denial of service 
 CVE-2017-12188	n/a	fixed-stable	stable (by base release)		arch/x86/kvm/mmu.c in the Linux kernel through 4.13.5, when nested virtualisation is used, does not properly traverse guest pagetable entries to resolve a guest
 CVE-2017-12190	OPEN	fixed-stable	stable (by base release)		[memory leak when merging buffers in SCSI IO vectors]
 CVE-2017-12192	OPEN	fixed-stable	stable (by base release)		A vulnerability was found in the Key Management sub component of the Linux kernel, where when trying to issue a KEYTCL_READ on negative key would lead to a NULL
 CVE-2017-12193	OPEN	fixed-stable	stable (by base release)		Null pointer dereference due to incorrect node-splitting in assoc_array implementation
 CVE-2017-12762	n/a	fixed-stable	stable (by base release)		In /drivers/isdn/i4l/isdn_net.c: A user-controlled buffer is copied into a local buffer of constant size using strcpy without a length check which can cause a b
-CVE-2017-13080	n/a	fixed-stable	stable (by base release)		mac80211 driver also has key reinstallation problem "KRACK"
+CVE-2017-13080	n/a	fixed-stable	stable (by base release)		"mac80211 driver also has key reinstallation problem ""KRACK"""
 CVE-2017-13166	n/a	fixed-stable	stable v4.14.20		An elevation of privilege vulnerability in the kernel v4l2 video driver
 CVE-2017-13168	n/a	fixed-stable	stable v4.14.55		scsi kernel driver can improperly access userspace memory permitting kernel memory corruption
 CVE-2017-13216	OPEN	fixed-stable	stable v4.14.14		escalation of privileges (EoP) in ashmem_ioctl function in drivers/staging/android/ashmen.c
@@ -311,7 +311,7 @@ CVE-2017-17712	OPEN	fixed-stable	stable v4.14.11		The raw_sendmsg() function in 
 CVE-2017-17741	n/a	fixed-stable	stable v4.14.14		KVM: X86: Fix stack-out-of-bounds read in write_mmio
 CVE-2017-17805	n/a	fixed-stable	stable v4.14.8		The Salsa20 encryption algorithm in the Linux kernel before 4.14.8 does not correctly handle zero-length inputs, allowing a local attacker able to use the AF_AL
 CVE-2017-17806	OPEN	fixed-stable	stable v4.14.8		The HMAC implementation (crypto/hmac.c) in the Linux kernel before 4.14.8 does not validate that the underlying cryptographic hash algorithm is unkeyed, allowin
-CVE-2017-17807	OPEN	fixed-stable	stable v4.14.6		The KEYS subsystem in the Linux kernel before 4.14.6 omitted an access-control check when adding a key to the current task's "default request-key keyring" via t
+CVE-2017-17807	OPEN	fixed-stable	stable v4.14.6		"The KEYS subsystem in the Linux kernel before 4.14.6 omitted an access-control check when adding a key to the current task's ""default request-key keyring"" via t"
 CVE-2017-17852	n/a	fixed-stable	stable v4.14.9		kernel/bpf/verifier.c in the Linux kernel through 4.14.8 allows local users to cause a denial of service (memory corruption) or possibly have unspecified other 
 CVE-2017-17853	n/a	fixed-stable	stable v4.14.9		kernel/bpf/verifier.c in the Linux kernel through 4.14.8 allows local users to cause a denial of service (memory corruption) or possibly have unspecified other 
 CVE-2017-17854	n/a	fixed-stable	stable v4.14.9		kernel/bpf/verifier.c in the Linux kernel through 4.14.8 allows local users to cause a denial of service (integer overflow and memory corruption) or possibly ha
@@ -377,7 +377,7 @@ CVE-2018-5344	OPEN	fixed-stable	stable v4.14.17		loop: fix concurrent lo_open/lo
 CVE-2018-5391	OPEN	fixed-stable	stable v4.14.71		FragmentSmack (IP fragments)
 CVE-2018-5703	n/a	fixed-stable	stable v4.14.86		KASAN: slab-out-of-bounds Write in tcp_v6_syn_recv_sock
 CVE-2018-5750	n/a	fixed-stable	stable v4.14.20		ACPI: sbshc: remove raw pointer from printk message
-CVE-2018-5803	n/a	fixed-stable	stable v4.14.25		In the Linux Kernel before version 4.15.8, 4.14.25, 4.9.87, 4.4.121, 4.1.51, and 3.2.102, an error in the "_sctp_make_chunk()" function (net/sctp/sm_make_chunk.
+CVE-2018-5803	n/a	fixed-stable	stable v4.14.25		"In the Linux Kernel before version 4.15.8, 4.14.25, 4.9.87, 4.4.121, 4.1.51, and 3.2.102, an error in the ""_sctp_make_chunk()"" function (net/sctp/sm_make_chunk."
 CVE-2018-5814	n/a	fixed-stable	stable v4.14.43		In the Linux Kernel before version 4.16.11, 4.14.43, 4.9.102, and 4.4.133, multiple race condition errors when handling probe, disconnect, and rebind operations
 CVE-2018-5848	n/a	fixed-stable	stable v4.14.86		wil6210: missing length check in wmi_set_ie
 CVE-2018-5953	OPEN	fixed-stable	stable v4.14.88		information disclosure
@@ -466,7 +466,7 @@ CVE-2018-19824	OPEN	fixed-stable	stable v4.14.88	sound/usb/card.c	ALSA: usb-audi
 CVE-2018-19854	n/a	fixed-stable	stable v4.14.82	crypto/crypto_user.c	An issue was discovered in the Linux kernel before 4.19.3. crypto_report_one() and related functions in crypto/crypto_user.c (the crypto user configuration API)
 CVE-2018-19985	n/a	fixed-stable	stable v4.14.91	drivers/net/usb/hso.c	USB: hso: Fix OOB memory access in hso_probe/hso_get_config_data
 CVE-2018-20169	OPEN	fixed-stable	stable v4.14.88	drivers/usb/core/hub.c,drivers/usb/core/usb.c,drivers/usb/host/hwa-hc.c,include/linux/usb.h	An issue was discovered in the Linux kernel before 4.19.9. The USB subsystem mishandles size checks during the reading of an extra descriptor, related to __usb_
-CVE-2018-20510	OPEN	fixed-stable	stable v4.14.22		binder: replace "%p" with "%pK"
+CVE-2018-20510	OPEN	fixed-stable	stable v4.14.22		"binder: replace ""%p"" with ""%pK"""
 CVE-2018-20511	n/a	fixed-stable	stable v4.14.73		An issue was discovered in the Linux kernel before 4.18.11. The ipddp_ioctl function in drivers/net/appletalk/ipddp.c allows local users to obtain sensitive ker
 CVE-2018-20784	n/a	fixed-stable	stable v4.14.93	kernel/sched/fair.c	In the Linux kernel before 4.20.2, kernel/sched/fair.c mishandles leaf cfs_rq's, which allows attackers to cause a denial of service (infinite loop in update_bl
 CVE-2018-20836	n/a	fixed-stable	stable v4.14.118	drivers/scsi/libsas/sas_expander.c	scsi: libsas: fix a race condition when smp task timeout
@@ -506,7 +506,7 @@ CVE-2019-3900	n/a	fixed-stable	stable v4.14.133	drivers/vhost/net.c,drivers/vhos
 CVE-2019-3901	n/a	fixed-stable	stable (by base release)		perf_event_open() and execve() race in setuid programs allows a data leak
 CVE-2019-5108	n/a	fixed-stable	stable v4.14.166	net/mac80211/cfg.c,net/mac80211/sta_info.c	CAM table denial-of-service vulnerability
 CVE-2019-5489	OPEN	fixed-stable	stable v4.14.121	mm/mincore.c	The mincore() implementation in mm/mincore.c in the Linux kernel through 4.19.13 allowed local attackers to observe page cache access patterns of other processe
-CVE-2019-6133	OPEN	fixed-stable	stable v4.14.93	kernel/fork.c	In PolicyKit (aka polkit) 0.115, the "start time" protection mechanism can be bypassed because fork() is not atomic, and therefore authorization decisions are i
+CVE-2019-6133	OPEN	fixed-stable	stable v4.14.93	kernel/fork.c	"In PolicyKit (aka polkit) 0.115, the ""start time"" protection mechanism can be bypassed because fork() is not atomic, and therefore authorization decisions are i"
 CVE-2019-6974	n/a	fixed-stable	stable v4.14.99	virt/kvm/kvm_main.c	kvm: fix kvm_ioctl_create_device() reference counting  https://bugzilla.redhat.com/show_bug.cgi?id=1671913  https://git.kernel.org/pub/scm/virt/kvm/kvm.git/comm
 CVE-2019-7221	n/a	fixed-stable	stable v4.14.99	arch/x86/kvm/vmx.c	KVM: nVMX: unconditionally cancel preemption timer in free_nested
 CVE-2019-7222	n/a	fixed-stable	stable v4.14.99	arch/x86/kvm/x86.c	KVM: x86: work around leak of uninitialized stack contents
@@ -756,7 +756,7 @@ CVE-2020-14416	n/a	fixed-stable	stable v4.14.169	drivers/net/can/slcan.c,drivers
 CVE-2020-15393	n/a	fixed-stable	stable v4.14.188	drivers/usb/misc/usbtest.c	usb: usbtest: fix missing kfree(dev->buf) in usbtest_disconnect
 CVE-2020-15436	OPEN	fixed-stable	stable v4.14.186	fs/block_dev.c	Use-after-free vulnerability in fs/block_dev.c in the Linux kernel before 5.8 allows local users to gain privileges or cause a denial of service by leveraging i
 CVE-2020-15437	n/a	fixed-stable	stable v4.14.190	drivers/tty/serial/8250/8250_core.c	The Linux kernel before version 5.8 is vulnerable to a NULL pointer dereference in drivers/tty/serial/8250/8250_core.c:serial8250_isa_init_ports() that allows l
-CVE-2020-15802	n/a	not-affected			BLURtooth: "Dual mode" hardware using CTKD are vulnerable to key overwrite
+CVE-2020-15802	n/a	not-affected			"BLURtooth: ""Dual mode"" hardware using CTKD are vulnerable to key overwrite"
 CVE-2020-16119	n/a	fixed-stable	stable v4.14.247	net/dccp/minisocks.c	net: dccp: fix structure use-after-free
 CVE-2020-16120	n/a	fixed-ours	48ff6e0cdb54		incorrect unprivileged overlayfs permission checking
 CVE-2020-16166	OPEN	fixed-stable	stable v4.14.193	drivers/char/random.c,include/linux/random.h,kernel/time/timer.c,lib/random32.c	random32: update the net random state on interrupt and activity
@@ -806,7 +806,7 @@ CVE-2020-28974	n/a	fixed-stable	stable v4.14.205	drivers/tty/vt/vt.c	vt: Disable
 CVE-2020-29368	n/a	fixed-stable	stable v4.14.185	mm/huge_memory.c	An issue was discovered in __split_huge_pmd in mm/huge_memory.c in the Linux kernel before 5.7.5. The copy-on-write implementation can grant unintended write ac
 CVE-2020-29370	OPEN	fixed-stable	stable v4.14.174	mm/slub.c	An issue was discovered in kmem_cache_alloc_bulk in mm/slub.c in the Linux kernel before 5.5.11. The slowpath lacks the required TID increment, aka CID-fd4d9c7d
 CVE-2020-29371	n/a	fixed-stable	stable v4.14.195	fs/romfs/storage.c	An issue was discovered in romfs_dev_read in fs/romfs/storage.c in the Linux kernel before 5.8.4. Uninitialized memory leaks to userspace, aka CID-bcf85fcedfdd.
-CVE-2020-29374	OPEN	fixed-stable	stable v4.14.232	mm/gup.c,mm/huge_memory.c	gup: document and work around "COW can break either way" issue
+CVE-2020-29374	OPEN	fixed-stable	stable v4.14.232	mm/gup.c,mm/huge_memory.c	"gup: document and work around ""COW can break either way"" issue"
 CVE-2020-29568	n/a	fixed-stable	stable v4.14.213	drivers/net/xen-netback/xenbus.c,drivers/xen/xenbus/xenbus_client.c,drivers/xen/xenbus/xenbus_xs.c,include/xen/xenbus.h	Frontends can trigger OOM in Backends by update a watched path
 CVE-2020-29569	n/a	fixed-stable	stable v4.14.213	drivers/block/xen-blkback/xenbus.c	Use after free triggered by block frontend in Linux blkback
 CVE-2020-29660	OPEN	fixed-stable	stable v4.14.212	drivers/tty/tty_io.c,drivers/tty/tty_jobctrl.c,include/linux/tty.h	tty: Fix ->session locking
@@ -1039,7 +1039,7 @@ CVE-2022-0492	n/a	fixed-stable	stable v4.14.266	kernel/cgroup/cgroup-v1.c	cgroup
 CVE-2022-0494	OPEN	fixed-stable	stable v4.14.282	block/bio.c	block-map: add __GFP_ZERO flag for alloc_page in function bio_copy_kern
 CVE-2022-0617	n/a	fixed-stable	stable v4.14.265	fs/udf/inode.c	Null pointer dereference can be triggered when write to an ICB inode
 CVE-2022-0812	n/a	fixed-stable	stable v4.14.285	net/sunrpc/xprtrdma/rpc_rdma.c	NFS over RDMA random memory leakage
-CVE-2022-0847	n/a	fixed-stable	stable v4.14.268	lib/iov_iter.c	lib/iov_iter: initialize "flags" in new pipe_buffer
+CVE-2022-0847	n/a	fixed-stable	stable v4.14.268	lib/iov_iter.c	"lib/iov_iter: initialize ""flags"" in new pipe_buffer"
 CVE-2022-0850	OPEN	fixed-stable	stable v4.14.240	fs/ext4/extents.c	[Unknown description]
 CVE-2022-0854	OPEN	not-affected		Documentation/DMA-attributes.txt,include/linux/dma-mapping.h,kernel/dma/swiotlb.c	swiotlb information leak with DMA_FROM_DEVICE
 CVE-2022-1011	OPEN	fixed-stable	stable v4.14.276	fs/fuse/dev.c,fs/fuse/file.c,fs/fuse/fuse_i.h	fuse: fix pipe buffer lifetime for direct_io
@@ -1417,7 +1417,7 @@ CVE-2023-2194	n/a	fixed-stable	stable v4.14.312	drivers/i2c/busses/i2c-xgene-sli
 CVE-2023-2269	OPEN	fixed-stable	stable v4.14.315	drivers/md/dm-ioctl.c	A possible deadlock in dm_get_inactive_table in dm- ioctl.c leads to dos
 CVE-2023-2513	OPEN	fixed-stable	stable v4.14.291	fs/ext4/xattr.c	ext4: fix use-after-free in ext4_xattr_set_entry
 CVE-2023-2612	n/a	not-affected			shiftfs lock unbalance
-CVE-2023-2640	n/a	not-affected			On Ubuntu kernels carrying both c914c0e27eb0 and "UBUNTU: SAUCE: overlayfs: Skip permission checking for trusted.overlayfs.* xattrs", an unprivileged user may s
+CVE-2023-2640	n/a	not-affected			"On Ubuntu kernels carrying both c914c0e27eb0 and ""UBUNTU: SAUCE: overlayfs: Skip permission checking for trusted.overlayfs.* xattrs"", an unprivileged user may s"
 CVE-2023-2860	n/a	fixed-stable	stable v4.14.293	net/ipv6/seg6.c	[ipv6: sr: fix out-of-bounds read when setting HMAC data.]
 CVE-2023-2985	n/a	fixed-stable	stable v4.14.308	fs/hfsplus/super.c	A use after free flaw was found in hfsplus_put_super in fs/hfsplus/super.c in the Linux Kernel. This flaw could allow a local user to cause a denial of service 
 CVE-2023-3006	n/a	not-affected		arch/arm64/include/asm/cputype.h,arch/arm64/kernel/cpu_errata.c	arm64: Add AMPERE1 to the Spectre-BHB affected list
@@ -1812,7 +1812,7 @@ CVE-2024-49949	n/a	not-affected		net/core/dev.c	net: avoid potential underflow i
 CVE-2024-49952	OPEN	fixed-ours	0a0e8246a6c0	net/ipv4/netfilter/nf_dup_ipv4.c,net/ipv6/netfilter/nf_dup_ipv6.c	netfilter: nf_tables: prevent nf_skb_duplicated corruption
 CVE-2024-49959	OPEN	fixed-ours	17a77e6eb00d	fs/jbd2/checkpoint.c	jbd2: stop waiting for space when jbd2_cleanup_journal_tail() returns error
 CVE-2024-49960	n/a	fixed-ours	8e3cecf345f8	fs/ext4/super.c	ext4: fix timer use-after-free on failed mount
-CVE-2024-49975	n/a	fixed-ours	53343ad3007c	kernel/events/uprobes.c	uprobes: fix kernel info leak via "[uprobes]" vma
+CVE-2024-49975	n/a	fixed-ours	53343ad3007c	kernel/events/uprobes.c	"uprobes: fix kernel info leak via ""[uprobes]"" vma"
 CVE-2024-50006	OPEN	fixed-ours	af16dae3e5c6	fs/ext4/migrate.c	ext4: fix i_data_sem unlock order in ext4_ind_migrate()
 CVE-2024-50015	n/a	not-affected		fs/ext4/file.c	ext4: dax: fix overflowing extents beyond inode size when partially writing
 CVE-2024-50024	OPEN	fixed-ours	3ab6526652fd	include/net/sock.h,net/netlink/af_netlink.c	net: Fix an unsafe loop on the list
