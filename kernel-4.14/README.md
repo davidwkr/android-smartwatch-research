@@ -62,7 +62,7 @@ The 4.14 kernel boots on one watch with the stock Android 8.1 userspace. Functio
 - The battery gauge read 100% right after switching from 4.4 at 74%.
 
 One lesson from the port: 4.14 switches off power rails that have no registered consumer, which 4.4 left on.
-A sensor lost power this way; the device tree now keeps those rails on.
+A sensor lost power this way and could be fixed by keeping the rails powered on.
 
 ![A watch running a 4.14.336 kernel, SELinux enforcing](img/watch-kernel-4.14.336.png)
 
