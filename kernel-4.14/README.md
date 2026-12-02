@@ -23,7 +23,8 @@ Kernel source releases, downloadable builds and patch distribution are outside t
   (files touched by each fix), snapshot of 2026-11-30/12-01. CVEs published later are not covered.
 - Scope: every CVE that affects the 4.14 line, plus every candidate of the 4.4 ledger. CVEs whose fix touches
   no file in the build's own dependency records (about 5,000) are marked not built and left out of the
-  published ledger. Candidate matching alone is not proof that a vulnerability is exploitable.
+  published ledger, as are 86 whose fix touches only other CPU architectures. Candidate matching alone is
+  not proof that a vulnerability is exploitable.
 - Categories per CVE, as in the 4.4 ledger: stable-fixed (by the 4.14 stable releases), tree-fixed
   (by my CVE backport), present (the fix is already in the tree), not-affected or not-affected-hw
   (with evidence), OPEN, and unknown (record too vague to place).
@@ -35,10 +36,11 @@ Kernel source releases, downloadable builds and patch distribution are outside t
 
 - My kernel: Linux 4.14.336 (final upstream 4.14 LTS) + my backports. Upstream 4.14 is end of life, so every
   later fix in this kernel is my own backport.
-- 2,734 CVE candidates in build scope. The current ledger marks 2,270 fixed: 1,119 through the 4.14 stable
-  releases and 1,151 through my CVE backports. 436 are reviewed as already present (250) or not affected (186),
+- 2,648 CVE candidates in build scope. The current ledger marks 2,192 fixed: 1,041 through the 4.14 stable
+  releases and 1,151 through my CVE backports. 428 are reviewed as already present (250) or not affected (178),
   22 remain open and 6 are unknown.
-- Of the 22 open: 19 have no upstream fix to port; 3 have one that needs infrastructure 4.14 lacks.
+- Of the 22 open: 14 have no upstream fix to port, 4 have a fix that needs infrastructure 4.14 lacks, and
+  4 low-risk ones are deferred.
 - The 1,254 candidates of the 4.4 ledger (all open on the stock 4.4.83 kernel), on 4.14:
   1,001 fixed (248 by stable, 753 by my backports), 219 present or not affected, 30 not built in the 4.14 configuration,
   4 open.
